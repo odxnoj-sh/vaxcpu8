@@ -1,0 +1,13 @@
+build/
+asm
+vaxcpu8
+tests/test_runner
+*.o
+*.d
+*.bin
+*.hex
+*.lst
+*.tmp
+*.swp
+*~
+.DS_Store
